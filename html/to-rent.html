@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"> 
+<head>
+<meta charset="utf-8"> 
+<meta name="viewport" content="width=device-width,initial-scale=1"> <!-- Makes site responsive on mobile -->
+<title>Properties To Rent in Dubai</title> <!-- Title shown in browser tab -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> 
+<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<!-- Navbar --> 
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top"> <!-- Navigation bar, fixed to top -->
+  <div class="container"> <!-- Bootstrap container for spacing -->
+    <!-- Logo as home button -->
+    <a class="navbar-brand" href="index.html"> <!-- Clicking logo goes to homepage -->
+      <img src="..//images/logo.png" alt="Keys to Dubai Logo" height="50"> <!-- Logo image -->
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"> <!-- Mobile menu toggle button -->
+      <span class="navbar-toggler-icon"></span> <!-- Hamburger icon for mobile menu -->
+    </button>
+    <div class="collapse navbar-collapse" id="nav"> <!-- Collapsible menu (hidden on mobile until toggled) -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0"> <!-- Navigation links list -->
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li> <!-- Home link -->
+        <li class="nav-item"><a class="nav-link" href="for-sale.html">For Sale</a></li> <!-- For Sale link -->
+        <li class="nav-item"><a class="nav-link" href="to-rent.html">To Rent</a></li> <!-- To Rent link -->
+        <li class="nav-item"><a class="nav-link" href="favourites.html">Favourites</a></li> <!-- Favourites link -->
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li> <!-- About link -->
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li> <!-- Contact link -->
+                <li class="nav-item"><a class="nav-link" href="publishListings.html">Publish your Listings</a></li> 
+      </ul>
+      <div class="d-flex gap-2"> <!-- Right side buttons (Login & Sign Up) -->
+        <a class="btn btn-outline-primary btn-sm" href="login.html">Login</a> <!-- Login button -->
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a> <!-- Sign Up button -->
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5"> <!-- Main content container with padding -->
+  <div class="row"> <!-- Bootstrap row -->
+    <!-- Filters -->
+    <aside class="col-lg-3 mb-4"> <!-- Sidebar column for filters -->
+      <div class="card"> <!-- Card for filter options -->
+        <div class="card-body"> <!-- Card content -->
+          <h5 class="card-title">Filters</h5> <!-- Filters title -->
+          <div class="mb-3"> <!-- Filter: Location -->
+            <label class="form-label">Location</label>
+            <input id="filter-location" class="form-control" placeholder="e.g., Marina"> <!-- Input for location -->
+          </div>
+          <div class="mb-3"> <!-- Filter: Beds -->
+            <label class="form-label">Beds</label>
+            <select id="filter-beds" class="form-select"> <!-- Dropdown for bedrooms -->
+              <option value="any">Any</option>
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+            </select>
+          </div>
+          <div class="mb-3"> <!-- Filter: Price -->
+            <label class="form-label">Price</label>
+            <select id="filter-price" class="form-select"> <!-- Dropdown for price range -->
+              <option value="any">Any</option>
+              <option value="low">Low</option>
+              <option value="mid">Mid</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div class="d-grid"><button id="apply-filters" class="btn btn-primary">Apply</button></div> <!-- Apply filters button -->
+        </div>
+      </div>
+    </aside>
+
+    <section class="col-lg-9"> <!-- Main section for property listings -->
+      <h1 class="h5 mb-3">Properties To Rent in Dubai</h1> <!-- Page heading -->
+      <div id="properties-list" class="row g-4"> <!-- Grid for property cards -->
+
+        <!-- Property card: Apartment in JBR -->
+        <div class="col-md-6 col-lg-4"> <!-- Column (responsive sizes) -->
+          <div class="card property-card h-100" data-location="JBR" data-beds="3" data-price="AED 180,000 / year"> <!-- Card with data attributes -->
+            <img src="https://cloud.famproperties.com/project/large/shams-jbr-225504-161002.jpg" class="card-img-top property-thumb" alt="Apartment in JBR"> <!-- Property image -->
+            <div class="card-body"> <!-- Card content -->
+              <div class="d-flex justify-content-between align-items-start mb-2"> <!-- Price + type -->
+                <h5 class="mb-0 price">AED 180,000 / year</h5> <!-- Price -->
+                <small class="text-muted">Apartment</small> <!-- Type -->
+              </div>
+              <p class="card-text">Apartment in JBR</p> <!-- Description -->
+              <a href="../properties/property-jbr-apartment.html" class="btn btn-outline-primary w-100">View Details</a> <!-- Details button -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Property card: Villa in Arabian Ranches -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="Arabian Ranches" data-beds="4" data-price="AED 250,000 / year">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.YcLbejel3Z_EU9xMyFZd1QHaFi?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top property-thumb" alt="Villa in Arabian Ranches">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 250,000 / year</h5>
+                <small class="text-muted">Villa</small>
+              </div>
+              <p class="card-text">Villa in Arabian Ranches</p>
+              <a href="../properties/property-arabian-ranches-villa.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+<!-- Property card: Apartment in Business Bay -->
+<div class="col-md-6 col-lg-4">
+  <div class="card property-card h-100" data-location="Business Bay" data-beds="2" data-price="AED 140,000 / year">
+    <img src="https://www.john-taylor.com/rental-apartment-business-bay-ori100-L0834DU-72455764.jpg?datetime=2020-05-28" class="card-img-top property-thumb" alt="Apartment in Business Bay">
+    <div class="card-body">
+      <div class="d-flex justify-content-between align-items-start mb-2">
+        <h5 class="mb-0 price">AED 140,000 / year</h5>
+        <small class="text-muted">Apartment</small>
+      </div>
+      <p class="card-text">Apartment in Business Bay</p>
+      <a href="../properties/property-business-bay-apartment.html" class="btn btn-outline-primary w-100">View Details</a>
+    </div>
+  </div>
+</div>
+
+
+        <!-- Property card: Loft in City Walk -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="City Walk" data-beds="2" data-price="AED 220,000 / year">
+            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/527339100.jpg?k=4941c5338c97ebb4d9b017bdbf362d95b44a759b5d6a390b26302ac59f8af0f0&o=" class="card-img-top property-thumb" alt="Loft in City Walk">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 220,000 / year</h5>
+                <small class="text-muted">Loft</small>
+              </div>
+              <p class="card-text">Loft in City Walk</p>
+              <a href="../properties/property-citywalk-loft.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- End of property listings grid -->
+    </section>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-light text-center py-4 mt-5 border-top"> <!-- Footer section -->
+  <div class="container"><small>© 2025 Keys to Dubai</small></div> <!-- Footer text -->
+</footer>
+
+<!-- Bootstrap and your JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> <!-- Bootstrap JavaScript -->
+
+</body>
+</html>

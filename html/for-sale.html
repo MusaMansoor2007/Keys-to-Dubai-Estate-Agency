@@ -1,0 +1,167 @@
+<!doctype html> 
+<html lang="en"> 
+<head>
+<meta charset="utf-8"> 
+<meta name="viewport" content="width=device-width,initial-scale=1"> <!-- Makes site responsive on mobile -->
+<title>Properties For Sale in Dubai</title> <!-- Page title shown in browser tab -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"> <!-- Bootstrap CSS for layout & styling -->
+<link href="styles.css" rel="stylesheet"> <!-- Your custom CSS file -->
+</head>
+<body>
+<!-- Navbar --> 
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top"> <!-- Navigation bar -->
+  <div class="container"> 
+    <!-- Logo as home button -->
+    <a class="navbar-brand" href="index.html"> <!-- Clicking logo goes to homepage -->
+      <img src="..//images/logo.png" alt="Keys to Dubai Logo" height="50"> <!-- Logo image -->
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"> <!-- Button for mobile menu toggle -->
+      <span class="navbar-toggler-icon"></span> <!-- Hamburger icon -->
+    </button>
+    <div class="collapse navbar-collapse" id="nav"> <!-- Collapsible menu (hidden on mobile until toggled) -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0"> <!-- Navigation links list -->
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li> 
+        <li class="nav-item"><a class="nav-link" href="for-sale.html">For Sale</a></li>
+        <li class="nav-item"><a class="nav-link" href="to-rent.html">To Rent</a></li> 
+        <li class="nav-item"><a class="nav-link" href="favourites.html">Favourites</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li> 
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li> 
+                <li class="nav-item"><a class="nav-link" href="publishListings.html">Publish your Listings</a></li> 
+      </ul>
+      <div class="d-flex gap-2"> <!-- Login/Sign Up buttons with space between -->
+        <a class="btn btn-outline-primary btn-sm" href="login.html">Login</a> <!-- Login button -->
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a> <!-- Sign Up button -->
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-5"> <!-- Main content section with padding -->
+  <div class="row"> <!-- Bootstrap row for layout -->
+    <!-- Filters -->
+    <aside class="col-lg-3 mb-4"> <!-- Sidebar column for filters -->
+      <div class="card"> <!-- Bootstrap card for filters -->
+        <div class="card-body"> <!-- Card content -->
+          <h5 class="card-title">Filters</h5> <!-- Title of filter section -->
+          <div class="mb-3"> <!-- Filter: Location -->
+            <label class="form-label">Location</label>
+            <input id="filter-location" class="form-control" placeholder="e.g., Marina"> <!-- Text input -->
+          </div>
+          <div class="mb-3"> <!-- Filter: Beds -->
+            <label class="form-label">No. of Beds</label>
+            <select id="filter-beds" class="form-select"> <!-- Dropdown for number of bedrooms -->
+              <option value="any">Any</option>
+              <option value="1">1+</option>
+              <option value="2">2+</option>
+              <option value="3">3+</option>
+              <option value="4">4+</option>
+            </select>
+          </div>
+          <div class="mb-3"> <!-- Filter: Price -->
+            <label class="form-label">Price</label>
+            <select id="filter-price" class="form-select"> <!-- Dropdown for price range -->
+              <option value="any">Any</option>
+              <option value="low">Low</option>
+              <option value="mid">Mid</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <div class="d-grid"><button id="apply-filters" class="btn btn-primary">Apply</button></div> <!-- Button to apply filters -->
+        </div>
+      </div>
+    </aside>
+
+    <section class="col-lg-9"> <!-- Main area for property listings -->
+      <h1 class="h5 mb-3">Properties For Sale in Dubai</h1> <!-- Section title -->
+      <div id="properties-list" class="row g-4"> <!-- Grid for property cards -->
+
+        <!-- Property card: Villa in Palm Jumeirah -->
+        <div class="col-md-6 col-lg-4"> <!-- Responsive column -->
+          <div class="card property-card h-100" data-location="Palm Jumeirah" data-beds="5" data-price="AED 28,500,000"> <!-- Card with property info -->
+            <img src="https://th.bing.com/th/id/R.18d369d4bcf2658bbfa34896b688b507?rik=o8DomSqA8uSjrQ&pid=ImgRaw&r=0" class="card-img-top property-thumb" alt="Villa in Palm Jumeirah"> <!-- Property image -->
+            <div class="card-body"> <!-- Card content -->
+              <div class="d-flex justify-content-between align-items-start mb-2"> <!-- Price + property type -->
+                <h5 class="mb-0 price">AED 28,500,000</h5> <!-- Price -->
+                <small class="text-muted">Villa</small> <!-- Property type -->
+              </div>
+              <p class="card-text">Villa in Palm Jumeirah</p> <!-- Short description -->
+              <a href="../properties/property-palm-jumeirah-villa.html" class="btn btn-outline-primary w-100">View Details</a> <!-- Details button -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Property card: Penthouse in Downtown Dubai -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="Downtown Dubai" data-beds="4" data-price="AED 15,800,000">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.g3MEHPI5NtplyMZJOCTroAHaE7?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top property-thumb" alt="Penthouse in Downtown Dubai">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 15,800,000</h5>
+                <small class="text-muted">Penthouse</small>
+              </div>
+              <p class="card-text">Penthouse in Downtown Dubai</p>
+              <a href="../properties/property-downtown-penthouse.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property card: Villa in Jumeirah Islands -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="Jumeirah Islands" data-beds="4" data-price="AED 12,900,000">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.DeM6G5MndMWZMS444KVmHQHaE8?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top property-thumb" alt="Villa in Jumeirah Islands">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 12,900,000</h5>
+                <small class="text-muted">Villa</small>
+              </div>
+              <p class="card-text">Villa in Jumeirah Islands</p>
+              <a href="../properties/property-jumeirah-islands-villa.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property card: Apartment in Dubai Marina -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="Dubai Marina" data-beds="2" data-price="AED 2,350,000">
+            <img src="https://th.bing.com/th/id/R.2bcfc020bf4d81937b8b1f6ebb8debe4?rik=OtGWSnF7IA0S3g&pid=ImgRaw&r=0" class="card-img-top property-thumb" alt="Apartment in Dubai Marina">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 2,350,000</h5>
+                <small class="text-muted">Apartment</small>
+              </div>
+              <p class="card-text">Apartment in Dubai Marina</p>
+              <a href="../properties/property-marina-apartment.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Property card: Mansion in Emirates Hills -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card property-card h-100" data-location="Emirates Hills" data-beds="7" data-price="AED 45,000,000">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.mA55URZJUkuMav5VWr3-NgHaEv?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top property-thumb" alt="Mansion in Emirates Hills">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <h5 class="mb-0 price">AED 45,000,000</h5>
+                <small class="text-muted">Villa</small>
+              </div>
+              <p class="card-text">Mansion in Emirates Hills</p>
+              <a href="../properties/property-emirates-hills-mansion.html" class="btn btn-outline-primary w-100">View Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- End of property list -->
+    </section>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-light text-center py-4 mt-5 border-top"> <!-- Footer section -->
+  <div class="container"><small>© 2025 Keys to Duabi</small></div> <!-- Copyright -->
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
